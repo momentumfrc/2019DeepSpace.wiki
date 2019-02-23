@@ -3,7 +3,7 @@
 We're trying out the new SparkMax/NEO combo this year for our arm and wrist.  The main drive is 4 CIMs on VictorSPXs.  The intake is 2 BAGs on VictorSPs.
 
 ## Design concepts
-* [The robot is easy to drive]
+* The robot is easy to drive
    * It should accelerate and decelerate without tipping
    * It should drive in a straight line at low and high speeds
    * It should turn consistently at low and high speeds
