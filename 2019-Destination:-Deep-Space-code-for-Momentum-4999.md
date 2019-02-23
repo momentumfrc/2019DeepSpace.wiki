@@ -1,4 +1,4 @@
-# Welcome to the 2019 Destination: Deep Space wiki for Momentum 4999!
+# Welcome to the 2019 Destination: Deep Space code for Momentum 4999
 
 We're trying out the new SparkMax/NEO combo this year for our arm and wrist.  The main drive is 4 CIMs on VictorSPXs.  The intake is 2 BAGs on VictorSPs.
 
