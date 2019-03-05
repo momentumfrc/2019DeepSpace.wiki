@@ -33,3 +33,26 @@
 * Cargo place in target
    * Intake rotates to angle the rollers for placement and arm moves to the correct height
    * On a pressed trigger, the rollers spin briefly to shoot.  The shoot power may be different for cargo ship vs. rocket
+
+## Detailed arm control
+| position\mode | cargo | Velcro hatch | grabber hatch |
+| :---: | --- | --- | --- |
+| 4 | cargo ship | x | x |
+| 3 | rocket 2 | rocket 2 | rocket 2 |
+| 2 | rocket 1 | low hatch | low hatch |
+| 1 | floor pickup | floor pickup | floor pickup |
+
+Mode select:
+* Y - cargo mode
+* X - Velcro hatch
+* B - grabber hatch
+
+Play controls:
+* A - Action; depends on situation
+   * cargo - grab or shoot cargo
+   * Velcro hatch - pick or place hatch
+   * grabber hatch - grab or release hatch
+* Left bumper - cycle preset to lower position
+* Right bumper - cycle preset to higher position
+* Left trigger - nudge arm lower, maintaining orientation of intake head
+* Right trigger - nudge arm higher, maintaining orientation of intake head
