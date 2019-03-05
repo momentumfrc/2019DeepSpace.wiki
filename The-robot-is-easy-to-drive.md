@@ -6,3 +6,6 @@
 
 ## It should turn consistently at low and high speeds
 * The robot has encoders on the main drive that can be used to regulate both slow and fast turns.  The two encoders are compared together and corrections are applied to the steering via a PID velocity controller.
+
+## It should be easy to drive forwards and backwards
+* Sometimes, it's challenging to drive the robot if it's facing towards the driver.  This can cause directional confusion.  There is a "head-tail" switch on the robot that flips the front and back to make backwards driving easier.
