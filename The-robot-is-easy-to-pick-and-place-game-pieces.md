@@ -8,17 +8,15 @@
 * Preset positions for different operations
    * Floor pickup
    * Cargo pickup
-   * Hatch pickup/place on first level - velcro mode
-   * Hatch pickup/place on first level - grabber mode
-   * Hatch place on second level - velcro mode
-   * Hatch place on second level - grabber mode
+   * Hatch pickup/place on first level
+   * Hatch place on second level
    * Cargo place in Cargo Ship
    * Cargo place in Rocket first level
    * Cargo place in Rocket second level
 * Hatch pickup from floor
-   * Intake rotates to velcro-down position and arm moves to an inch above the carpet
-   * On a held trigger, the arm drops the velcro to touch the hatch
-   * On a released trigger, the arm goes back to an inch above the carpet
+   * Intake rotates to the ground intake preset position
+   * The hatch is picked up in our scoop
+   * On the press of a button the hatch is flipped onto the Velcro for placement
 * Hatch pickup from the loading station
    * Intake rotates to present the grabber to the loading station and arm moves to the correct height
    * On a pressed trigger, the grabber latches onto the hatch
